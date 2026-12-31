@@ -2,7 +2,7 @@
 
 **Keyframe-Guided Mixture of Experts for Multi-Domain Moving Infrared Small Target Detection**
 
-PyTorch implementation of KFGMoE. The manuscript is currently under review.
+PyTorch implementation of KFGMoE. This work is accepted by TGRS2026.
 
 ![KFGMoE architecture](assets/architecture.png)
 
